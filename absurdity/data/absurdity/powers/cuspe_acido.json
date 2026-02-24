@@ -1,0 +1,12 @@
+{
+    "type": "origins:active_self",
+    "entity_action":{
+        "type": "origins:fire_projectile",
+        "entity_type": "minecraft:potion",
+        "tag": "{CustomPotionEffects:[{Id:19,Duration:100,Amplifier:0b}]}",
+        "divergence": 2,
+        "count": 1
+    },
+    "name": "Cuspe Ácido",
+    "description": "Você consegue cuspir ácido"
+}

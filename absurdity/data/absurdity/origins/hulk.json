@@ -1,0 +1,15 @@
+{
+    "powers":[
+        "absurdity:forca",
+        "absurdity:sobrevida",
+        "absurdity:grande",
+        "absurdity:fome"
+    ],
+    "icon": { 
+        "item":"minecraft:green_wool"
+    },
+    "order": 26,
+    "impact": 1,
+    "name": "Pedro - Hulk",
+    "description": "HULK SMASH!"
+}

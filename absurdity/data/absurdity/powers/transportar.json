@@ -1,0 +1,35 @@
+{
+    "type": "origins:action_on_entity_use",
+    "bientity_action":{
+        "type": "origins:target_action",
+        "action":{
+            "type": "origins:if_else",
+            "condition":
+            {
+                "type": "origins:dimension",
+                "dimension": "dimensoes:in_between"
+            },
+            "if_action":
+            {
+                "type": "origins:execute_command",
+                "command": "/execute in minecraft:overworld run tp @s ~ ~ ~"
+            },
+            "else_action":
+            {
+                "type": "origins:and",
+                "actions":[
+                    {
+                        "type": "origins:execute_command",
+                        "command": "/execute in dimensoes:in_between run tp @s ~ 0 ~"
+                    },
+                    {
+                        "type": "origins:execute_command",
+                        "command": "/title @s title \"The Absurd Lands\""
+                    }
+                ]
+            }
+        }
+    },
+    "name": "Transportar",
+    "description": "Você pode levar outros jogadores para a sua dimensão"
+}

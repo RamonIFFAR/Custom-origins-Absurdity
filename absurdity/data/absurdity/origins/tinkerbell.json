@@ -1,0 +1,17 @@
+{
+    "powers":[
+        "absurdity:brilho",
+        "absurdity:asas",
+        "absurdity:artesa",
+        "absurdity:velocidade",
+        "absurdity:fragilidade",
+        "absurdity:pequena"
+    ],
+    "icon":{
+        "item": "minecraft:experience_bottle"
+    },
+    "order": 25,
+    "impact": 2,
+    "name": "Sofia - Tinkerbell",
+    "description": "oi sininhooooooo!!!"
+}

@@ -1,0 +1,9 @@
+{
+    "type": "origins:modify_crafting",
+    "item_action": {
+        "type": "origins:modify",
+        "modifier": "packmoela:enhancement"
+    },
+    "name": "Artesa",
+    "description": "Você consegue fabricar itens mais poderosos mais facilmente"
+}

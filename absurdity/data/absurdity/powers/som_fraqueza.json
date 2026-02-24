@@ -1,0 +1,30 @@
+{
+  "type": "origins:action_over_time",
+  "interval": 5,
+  "entity_action": {
+    "type": "origins:apply_effect",
+    "effect": {
+      "effect": "minecraft:slowness",
+      "duration": 100,
+      "amplifier": 0,
+      "show_particles": true
+    }
+  },
+  "bientity_condition": {
+    "type": "origins:distance",
+    "comparison": "<=",
+    "compare_to": 10,
+    "condition": {
+      "type": "origins:target_condition",
+      "condition": {
+        "type": "origins:using_item",
+        "item_condition": {
+          "type": "origins:ingredient",
+          "ingredient": {
+            "item": "minecraft:goat_horn"
+          }
+        }
+      }
+    }
+  }
+}

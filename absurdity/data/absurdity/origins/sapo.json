@@ -1,0 +1,20 @@
+{
+    "powers":[
+        "origins:climbing",
+        "origins:aqua_affinity",
+        "origins:fall_immunity",
+        "origins:like_water",
+        "origins:swim_speed",
+        "origins:water_vision",
+        "absurdity:folego",
+        "absurdity:pulo",
+        "absurdity:inflamavel"
+    ],
+    "icon": { 
+        "item":"minecraft:lily_pad"
+    },
+    "order": 27,
+    "impact": 1,
+    "name": "Gustavo - Sapo",
+    "description": "Weberth Oliveira Sim. quando o facebook me lembra, eu apago mesmo Brendon Lima caralho mano teu nome é o barulho que o sapo faz"
+}

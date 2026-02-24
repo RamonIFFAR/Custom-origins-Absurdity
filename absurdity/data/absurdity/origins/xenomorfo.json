@@ -1,0 +1,16 @@
+{
+    "powers":[
+        "absurdity:sangue_acido",
+        "absurdity:velocidade",
+        "origins:climbing",
+        "absurdity:fisico_xeno",
+        "absurdity:cuspe_acido"
+    ],
+    "name": "Xenomorfo",
+    "description": "Você é um alien muito assustador",
+    "impact": 2,
+    "order": 30,
+    "icon":{
+        "item":"minecraft:dragon_egg"
+    }
+}

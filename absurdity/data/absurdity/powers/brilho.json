@@ -1,0 +1,9 @@
+{
+    "type": "origins:self_glow",
+    "use_teams": false,
+    "red": 0.5,
+    "blue": 0.3,
+    "green": 0.5,
+    "name": "Brilho Mágico",
+    "description": "Você brilha!!!"
+}

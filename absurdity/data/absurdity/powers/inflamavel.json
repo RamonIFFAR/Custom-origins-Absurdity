@@ -1,0 +1,15 @@
+{
+    "type": "origins:modify_damage_taken",
+    "modifier":
+    {
+        "operation": "multiply_total_multiplicative",
+        "value": 3
+    },
+    "damage_condition":
+    {
+        "type": "origins:type",
+        "damage_type": "minecraft:on_fire"
+    },
+    "name": "Inflamavel",
+    "description": "Você toma mais dano de fogo"
+}

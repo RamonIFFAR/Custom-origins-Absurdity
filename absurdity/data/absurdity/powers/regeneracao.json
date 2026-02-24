@@ -1,0 +1,16 @@
+{
+    "type": "origins:stacking_status_effect",
+    "min_stacks": 1,
+    "max_stacks": 1,
+    "duration_per_stack": 200,
+    "effect":
+    {
+        "effect": "minecraft:regeneration",
+        "is_ambient": true,
+        "show_particles": false,
+        "show_icon": false,
+        "duration": -1
+    },
+    "name": "Fator de cura",
+    "description": "Seu fator de cura acelerado permite recuperar vida switch"
+}

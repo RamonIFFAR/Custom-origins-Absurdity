@@ -1,0 +1,57 @@
+{
+    "type": "origins:multiple",
+    "forca":
+    {
+        "type": "origins:modify_damage_dealt",
+        "modifier":{
+            "operation": "addition",
+            "value": 2
+        }
+    },
+    "pulo":
+    {
+        "type": "origins:modify_jump",
+        "modifier":
+        {
+            "operation": "addition",
+            "value": 1.9
+        }
+    },
+    "resistencia_queda":
+    {
+        "type": "origins:invulnerability",
+        "damage_condition": {
+            "type": "origins:name",
+            "name": "fall"
+        }
+    },
+    "mineracao":
+    {
+        "type": "origins:modify_harvest",
+        "allow": true,
+        "block_condition": {
+            "type": "origins:in_tag",
+            "tag": "origins:natural_stone"
+        }
+    },
+    "velocidade":
+    {
+        "type": "origins:attribute",
+        "modifier":
+        {
+            "attribute": "minecraft:generic.movement_speed",
+            "value": 0.2,
+            "operation": "addition"
+        }
+    },
+    "velocidade_ar":
+    {
+        "type": "origins:modify_air_speed",
+        "modifier": {
+            "operation": "addition",
+            "value": 0.1
+        }
+    },
+    "name": "Super Força",
+    "description": "Você é fisicamente mais forte"
+}

@@ -1,0 +1,15 @@
+{
+    "powers":[
+        "absurdity:viajar",
+        "absurdity:queda_lenta",
+        "absurdity:transportar"
+    ],
+    "icon":
+    {
+        "item": "minecraft:nether_star"
+    },
+    "order": 28,
+    "impact": 2,
+    "name": "Ramon - Caixeiro Viajante",
+    "description": "Você viaja entre dimensões, como todo caixeiro-viajante"
+}

@@ -1,0 +1,15 @@
+{
+    "type": "origins:stacking_status_effect",
+    "min_stacks": 1,
+    "max_stacks": 1,
+    "duration_per_stack": 20,
+    "effect":
+    {
+        "effect": "minecraft:water_breathing",
+        "is_ambient": true,
+        "show_particles": false,
+        "show_icon": false
+    },
+    "name": "Anfíbio",
+    "description": "Você consegue respirar tanto na terra quanto na água"
+}

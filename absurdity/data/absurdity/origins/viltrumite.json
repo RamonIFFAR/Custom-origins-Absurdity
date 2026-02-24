@@ -1,0 +1,17 @@
+{
+    "powers":[
+        "absurdity:forcav",
+        "absurdity:resistencia",
+        "absurdity:regeneracao",
+        "absurdity:voo",
+        "absurdity:inflamavelv"
+    ],
+    "icon":
+    {
+        "item": "minecraft:red_wool"
+    },
+    "order": 29,
+    "impact": 2,
+    "name": "Viltrumita",
+    "description": "Eu sou o invencível todo mundo no restaurante:"
+}

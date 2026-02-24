@@ -1,0 +1,30 @@
+{
+    "has_precipitation": true,
+    "temperature": 0.20,
+    "downfall": 0.90,
+
+    "effects":
+    {
+        "water_color": 9839799,
+        "water_fog_color": 9839799,
+        "fog_color": 12638463,
+        "sky_color": 10039967,
+        "foliage_color": 14949705,
+        "grass_color": 4726168
+    },
+    "creature_spawn_probability": 0.2,
+	"spawners": {},
+	"spawn_costs": {},
+	"carvers": {},
+	"features": [
+		[],
+		[],
+		[],
+		[],
+		[],
+		[
+			"minecraft:trees_plains"
+		]
+	]
+
+}

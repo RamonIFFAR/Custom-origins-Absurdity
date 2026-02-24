@@ -1,0 +1,11 @@
+{
+    "type": "origins:attribute",
+    "modifier":
+    {
+        "attribute": "minecraft:generic.max_health",
+        "value": -8,
+        "operation": "addition"
+    },
+    "name": "Frágil",
+    "description": "Por conta de seu tamanho, todos os golpes doem mais"
+}
