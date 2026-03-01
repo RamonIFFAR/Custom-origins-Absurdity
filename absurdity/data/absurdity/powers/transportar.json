@@ -30,6 +30,24 @@
             }
         }
     },
+    "condition":{
+        "type": "origins:and",
+        "conditions":[
+            {
+                "type": "origins:equipped_item",
+                "equipment_slot": "mainhand",
+                "item_condition": {
+                    "type": "origins:ingredient",
+                    "ingredient": {
+                        "item": "minecraft:air"
+                    }
+                }
+            },
+            {
+                "type": "origins:sneaking"
+            }
+        ]
+    },
     "name": "Transportar",
     "description": "Você pode levar outros jogadores para a sua dimensão"
 }

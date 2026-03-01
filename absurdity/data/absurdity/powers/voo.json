@@ -1,5 +1,20 @@
 {
-    "type": "origins:creative_flight",
+    "type": "origins:multiple",
+    
+    "voo":{
+        "type": "origins:creative_flight"
+    },
+
+    "velocidade_voo":{
+        "type": "origins:modify_air_speed",
+        "modifier": {
+            "operation": "multiply_total",
+            "value": 1.30
+        },
+        "condition":{
+            "type": "origins:creative_flying"
+        }
+    },
     "name": "Voo",
-    "description": "Viltrumita voa" 
+    "description": "Viltrumita voa rápido"
 }
