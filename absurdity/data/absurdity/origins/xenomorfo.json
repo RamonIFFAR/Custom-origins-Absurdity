@@ -4,7 +4,10 @@
         "absurdity:velocidade",
         "origins:climbing",
         "absurdity:fisico_xeno",
-        "absurdity:cuspe_acido"
+        "absurdity:cuspe_acido",
+        "absurdity:inflamavelv",
+        "absurdity:eletrificavel",
+        "absurdity:escolhe_raca"
     ],
     "name": "Xenomorfo",
     "description": "Você é um alien muito assustador",
