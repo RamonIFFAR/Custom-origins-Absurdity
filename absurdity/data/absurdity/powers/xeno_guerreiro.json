@@ -1,0 +1,23 @@
+{
+    "type": "origins:multiple",
+    "forca":
+    {
+        "type": "origins:modify_damage_dealt",
+        "modifier":{
+            "operation": "addition",
+            "value": 2
+        }
+    },
+
+    "resistencia": {
+        "type": "origins:modify_damage_taken",
+        "modifier":
+        {
+            "operation": "multiply_total_multiplicative",
+            "value": -0.1
+        }
+    },
+    "name": " Xenomorfo Guerreiro",
+    "description": "Você é um xenomorfo adaptado para a guerra",
+    "hidden": false
+}

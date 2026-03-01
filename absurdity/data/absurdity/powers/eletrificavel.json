@@ -1,0 +1,13 @@
+{
+    "type": "origins:modify_damage_taken",
+    "modifier":{
+        "operation": "multiply_total",
+        "value": 2
+    },
+    "damage_condition": {
+        "type": "origins:type",
+        "damage_type": "minecraft:lightning_bolt"
+    },
+    "name": "eletrificavel",
+    "description": "Você é suscetível à danos elétricos. Recebe 2x mais dano de raios."
+}

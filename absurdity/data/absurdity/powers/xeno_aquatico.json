@@ -1,0 +1,37 @@
+{
+    "type": "origins:multiple",
+    "velocidade_nado":{
+        "type": "origins:modify_swim_speed",
+        "modifier":{
+            "operation": "multiply_total",
+            "value": 1.2
+        }
+    },
+    "velocidade_quebra":{
+        "type": "origins:modify_break_speed",
+        "modifier":{
+            "operation": "multiply_total",
+            "value": 5
+        },
+        "condition":{
+            "type": "origins:submerged_in",
+            "fluid": "minecraft:water"
+        }
+    },
+    "respiracao":{
+        "type": "origins:stacking_status_effect",
+        "min_stacks": 1,
+        "max_stacks": 1,
+        "duration_per_stack": 20,
+        "effect":
+        {
+            "effect": "minecraft:water_breathing",
+            "is_ambient": false,
+            "show_particles": false,
+            "show_icon": false
+        }
+    },
+    "name": "Xenomorfo Aquatico",
+    "descripton": "Você é um xenomorfo adaptado para nadar",
+    "hidden": false
+}

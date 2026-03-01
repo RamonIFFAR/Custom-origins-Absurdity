@@ -1,0 +1,117 @@
+{
+    "type": "origins:action_on_callback",
+    "entity_action_respawned":{
+        "type": "origins:and",
+        "actions": [
+            {
+                "type": "origins:if_else_list",
+                "actions":[
+                    {
+                        "condition":{
+                            "type": "origins:power",
+                            "power": "absurdity:xeno_aquatico"
+                        },
+                        "action":{
+                            "type": "origins:revoke_power",
+                            "power": "absurdity:xeno_aquatico",
+                            "source": "absurdity:xenos"
+                        }
+                    },
+
+                    {
+                        "condition":{
+                            "type": "origins:power",
+                            "power": "absurdity:xeno_corredor"
+                        },
+                        "action":{
+                            "type": "origins:revoke_power",
+                            "power": "absurdity:xeno_corredor",
+                            "source": "absurdity:xenos"
+                        }
+                    },
+
+                    {
+                        "condition":{
+                            "type": "origins:power",
+                            "power": "absurdity:xeno_guerreiro"
+                        },
+                        "action":{
+                            "type": "origins:revoke_power",
+                            "power": "absurdity:xeno_guerreiro",
+                            "source": "absurdity:xenos"
+                        }
+                    },
+                    {
+                        "condition":{
+                            "type": "origins:power",
+                            "power": "absurdity:xeno_rainha"
+                        },
+                        "action":{
+                            "type": "origins:revoke_power",
+                            "power": "absurdity:xeno_rainha",
+                            "source": "absurdity:xenos"
+                        }
+                    },
+                    {
+                        "condition":{
+                            "type": "origins:power",
+                            "power": "absurdity:xeno_voador"
+                        },
+                        "action":{
+                            "type": "origins:revoke_power",
+                            "power": "absurdity:xeno_voador",
+                            "source": "absurdity:xenos"
+                        }
+                    }
+                ]
+            },
+            {
+                "type": "origins:choice",
+                "actions": [
+                    {
+                        "element":{
+                            "type": "origins:grant_power",
+                            "power": "absurdity:xeno_aquatico",
+                            "source": "absurdity:xenos"
+                        },
+                        "weight": 10
+                    },
+                    {
+                        "element":{
+                            "type": "origins:grant_power",
+                            "power": "absurdity:xeno_corredor",
+                            "source": "absurdity:xenos"
+                        },
+                        "weight": 10
+                    },
+                    {
+                        "element":{
+                            "type": "origins:grant_power",
+                            "power": "absurdity:xeno_guerreiro",
+                            "source": "absurdity:xenos"
+                        },
+                        "weight": 10
+                    },
+                    {
+                        "element":{
+                            "type": "origins:grant_power",
+                            "power": "absurdity:xeno_rainha",
+                            "source": "absurdity:xenos"
+                        },
+                        "weight": 5
+                    },
+                    {
+                        "element":{
+                            "type": "origins:grant_power",
+                            "power": "absurdity:xeno_voador",
+                            "source": "absurdity:xenos"
+                        },
+                        "weight": 10
+                    }
+                ]
+            }
+        ]
+    },
+    "name": "Adaptação Xenomorfa",
+    "description": "Sempre que renascer, você poderá renascer como um xenomorfo aquatico, corredor, guerreiro, rainha ou voador."
+}

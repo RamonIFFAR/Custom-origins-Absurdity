@@ -1,0 +1,49 @@
+{
+    "type": "origins:multiple",
+    "forca":{
+        "type": "origins:modify_damage_dealt",
+        "modifier":{
+            "operation": "addition",
+            "value": 2
+        }
+    },
+    "resistencia":{
+        "type": "origins:modify_damage_taken",
+        "modifier":
+        {
+            "operation": "multiply_total_multiplicative",
+            "value": -0.1
+        }
+    },
+    "salto":{
+        "type": "origins:modify_jump",
+        "modifier":
+        {
+            "operation": "addition",
+            "value": 0.1
+        }
+    },
+    "tamanho":{
+        "type": "origins:action_on_callback",
+        "entity_action_added":
+        {
+            "type": "origins:execute_command",
+            "command": "/scale set pehkui:base 1.5 @s"
+        },
+        "entity_action_lost":
+        {
+            "type": "origins:execute_command",
+            "command": "/scale reset @s"
+        }
+    },
+    "haste":{
+        "type": "origins:modify_break_speed",
+        "modifier": {
+            "operation": "multiply_total",
+            "value": 1.3
+        }
+    },
+    "name": "Xenomorfo rainha",
+    "description": "Você é o xenomorfo mais poderoso",
+    "hidden": false
+}
